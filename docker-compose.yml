@@ -5,7 +5,6 @@ include:
 
 x-customizable-image: &customizable_image
   image: ${CUSTOM_IMAGE:-frappe/erpnext}:${CUSTOM_TAG:-$ERPNEXT_VERSION}
-  pull_policy: ${PULL_POLICY:-always}
   platform: linux/amd64
 
 x-depends-on-configurator: &depends_on_configurator
